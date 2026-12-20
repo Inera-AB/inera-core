@@ -1,0 +1,38 @@
+id: inera.fhir.inera-core
+canonical: https://fhir.inera.se/ig/inera-core
+name: IneraCore
+title: "Inera Core"
+description: "Gemensamma grundprofiler i FHIR R5 för Ineras tjänster: Patient, Practitioner, PractitionerRole, Organization och HealthcareService. Profilerna bygger på HL7 Swedens basprofiler och ärvs av Ineras domän- och tjänste-IG:er."
+status: draft
+version: 0.1.0
+fhirVersion: 5.0.0
+copyrightYear: 2026+
+releaseLabel: ci-build
+license: CC0-1.0
+
+publisher:
+  name: Inera AB
+  url: https://www.inera.se
+
+jurisdiction: urn:iso:std:iso:3166#SE "Sweden"
+
+parameters:
+  show-inherited-invariants: false
+  usage-stats-opt-out: true
+  i18n-default-lang: sv
+
+pages:
+  index.md:
+    title: Hem
+  introduction.md:
+    title: Inledning
+  basprofiler.md:
+    title: Förhållande till basprofilerna
+  usage.md:
+    title: Att ärva från Inera Core
+  about.md:
+    title: Om
+  downloads.md:
+    title: Nedladdningar
+  version-history.md:
+    title: Versionshistorik

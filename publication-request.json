@@ -1,0 +1,14 @@
+{
+  "mode" : "milestone",
+  "status" : "trial-use",
+  "sequence" : "STU 1",
+  "desc" : "Första version av Ineras gemensamma grundprofiler i R5.",
+  "first" : true,
+  "title" : "Inera Core",
+  "category" : "National Base",
+  "introduction" : "Gemensamma grundprofiler i FHIR R5 för Ineras tjänster.",
+  "ci-build" : "https://inera-ab.github.io/inera-core",
+  "registry-description" : "Gemensamma grundprofiler i FHIR R5 för Ineras tjänster.",
+  "registry-country" : "se",
+  "registry-authority" : "Inera"
+}
