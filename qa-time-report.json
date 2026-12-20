@@ -1,0 +1,620 @@
+{
+  "date" : "Sun, 20 Dec, 2026 08:57:12 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-inera.fhir.inera-core.json",
+    "size" : 6991,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 49,
+      "length" : 17
+    },
+    {
+      "activity" : "scan",
+      "start" : 50,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 50,
+      "length" : 15
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 307
+    },
+    {
+      "activity" : "validate",
+      "start" : 53,
+      "length" : 3625
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 57,
+      "length" : 93
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 80
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 71,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 75,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/HealthcareService-ExampleHealthcareService.json",
+    "size" : 331,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 49,
+      "length" : 4
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 50,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 50,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 159
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 30
+    },
+    {
+      "activity" : "generate1",
+      "start" : 57,
+      "length" : 17
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 14
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 71,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Organization-ExampleOrganization.json",
+    "size" : 595,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 49,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 12
+    },
+    {
+      "activity" : "generate1",
+      "start" : 57,
+      "length" : 12
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 13
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-ExamplePatient.json",
+    "size" : 465,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 49,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 8
+    },
+    {
+      "activity" : "generate1",
+      "start" : 57,
+      "length" : 9
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 11
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Practitioner-ExamplePractitioner.json",
+    "size" : 429,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 49,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 49,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 57,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 9
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/PractitionerRole-ExamplePractitionerRole.json",
+    "size" : 572,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 49,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 57,
+      "length" : 71
+    },
+    {
+      "activity" : "generate1",
+      "start" : 57,
+      "length" : 11
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 10
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-inera-core-healthcareservice.json",
+    "size" : 3029,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 49,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 49,
+      "length" : 17
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 49,
+      "length" : 73
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 50,
+      "length" : 679
+    },
+    {
+      "activity" : "validate",
+      "start" : 51,
+      "length" : 720
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 57,
+      "length" : 2
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 57,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 57,
+      "length" : 160
+    },
+    {
+      "activity" : "generate2",
+      "start" : 60,
+      "length" : 1389
+    },
+    {
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 1768
+    },
+    {
+      "activity" : "makeDependencies",
+      "start" : 67,
+      "length" : 1
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 71,
+      "length" : 7
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 75,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-inera-core-organization.json",
+    "size" : 3432,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 49,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 49,
+      "length" : 9
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 49,
+      "length" : 62
+    },
+    {
+      "activity" : "loadDepInfo",
+      "start" : 50,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 39
+    },
+    {
+      "activity" : "validate",
+      "start" : 52,
+      "length" : 278
+    },
+    {
+      "activity" : "generate1",
+      "start" : 57,
+      "length" : 96
+    },
+    {
+      "activity" : "generate2",
+      "start" : 61,
+      "length" : 592
+    },
+    {
+      "activity" : "generate2",
+      "start" : 65,
+      "length" : 366
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 71,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-inera-core-patient.json",
+    "size" : 3826,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 49,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 49,
+      "length" : 10
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 49,
+      "length" : 95
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 50,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 36
+    },
+    {
+      "activity" : "validate",
+      "start" : 52,
+      "length" : 408
+    },
+    {
+      "activity" : "validate",
+      "start" : 53,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 57,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 57,
+      "length" : 144
+    },
+    {
+      "activity" : "generate2",
+      "start" : 62,
+      "length" : 791
+    },
+    {
+      "activity" : "generate2",
+      "start" : 66,
+      "length" : 337
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 71,
+      "length" : 7
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 75,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-inera-core-practitioner.json",
+    "size" : 3841,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 49,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 49,
+      "length" : 8
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 49,
+      "length" : 64
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 25
+    },
+    {
+      "activity" : "validate",
+      "start" : 53,
+      "length" : 243
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 89
+    },
+    {
+      "activity" : "generate2",
+      "start" : 62,
+      "length" : 586
+    },
+    {
+      "activity" : "generate2",
+      "start" : 66,
+      "length" : 185
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 71,
+      "length" : 6
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 75,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-inera-core-practitionerrole.json",
+    "size" : 4454,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 49,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 49,
+      "length" : 8
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 49,
+      "length" : 44
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 51,
+      "length" : 19
+    },
+    {
+      "activity" : "validate",
+      "start" : 53,
+      "length" : 161
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 57,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 58,
+      "length" : 77
+    },
+    {
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 436
+    },
+    {
+      "activity" : "generate2",
+      "start" : 66,
+      "length" : 131
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 71,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "/input/includes/menu.xml",
+    "size" : 988,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 694
+  },
+  {
+    "name" : "/input/pagecontent/downloads.md",
+    "size" : 271,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/introduction.md",
+    "size" : 980,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 2356,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/usage.md",
+    "size" : 958,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/about.md",
+    "size" : 720
+  },
+  {
+    "name" : "/input/pagecontent/basprofiler.md",
+    "size" : 2014,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/version-history.md",
+    "size" : 384,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/template/config",
+    "size" : 0
+  },
+  {
+    "name" : "/template/config/_config.yml",
+    "size" : 140
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4272,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 63,
+      "length" : 1
+    }]
+  }]
+}

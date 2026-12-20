@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Practitioner xmlns="http://hl7.org/fhir">
+  <id value="ExamplePractitioner"/>
+  <meta>
+    <profile value="https://fhir.inera.se/ig/inera-core/StructureDefinition/inera-core-practitioner"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: Practitioner ExamplePractitioner</b></p><a name="ExamplePractitioner"> </a><a name="hcExamplePractitioner"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-inera-core-practitioner.html">Inera Core Practitioner</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Eva Svensson (urn:oid:1.2.752.29.4.19#SE2321000016-ABC123)</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="Administrative gender">Gender:</td><td colspan="3">Female</td></tr></table></div>
+  </text>
+  <identifier>
+    <system value="urn:oid:1.2.752.29.4.19"/>
+    <value value="SE2321000016-ABC123"/>
+  </identifier>
+  <name>
+    <family value="Svensson"/>
+    <given value="Eva"/>
+  </name>
+  <gender value="female"/>
+</Practitioner>

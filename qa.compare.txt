@@ -1,0 +1,96 @@
+IneraCore : Validation Results
+=========================================
+
+err = 0, warn = 6, info = 34, broken links = 0
+$--
+Generated $--. FHIR version $-- for inera.fhir.inera-core#$-- (canonical = https://fhir.inera.se/ig/inera-core)
+ Build Errors : 0 / 0 / 0
+ /home/runner/work/inera-core/inera-core/fsh-generated/resources/HealthcareService-ExampleHealthcareService : 0 / 0 / 1
+ /home/runner/work/inera-core/inera-core/fsh-generated/resources/ImplementationGuide-inera.fhir.inera-core : 0 / 0 / 20
+ /home/runner/work/inera-core/inera-core/fsh-generated/resources/Organization-ExampleOrganization : 0 / 1 / 1
+ /home/runner/work/inera-core/inera-core/fsh-generated/resources/Patient-ExamplePatient : 0 / 1 / 1
+ /home/runner/work/inera-core/inera-core/fsh-generated/resources/Practitioner-ExamplePractitioner : 0 / 1 / 1
+ /home/runner/work/inera-core/inera-core/fsh-generated/resources/PractitionerRole-ExamplePractitionerRole : 0 / 1 / 1
+ /home/runner/work/inera-core/inera-core/fsh-generated/resources/StructureDefinition-inera-core-healthcareservice : 0 / 1 / 4
+ /home/runner/work/inera-core/inera-core/fsh-generated/resources/StructureDefinition-inera-core-organization : 0 / 0 / 4
+ /home/runner/work/inera-core/inera-core/fsh-generated/resources/StructureDefinition-inera-core-patient : 0 / 0 / 4
+ /home/runner/work/inera-core/inera-core/fsh-generated/resources/StructureDefinition-inera-core-practitioner : 0 / 0 / 4
+ /home/runner/work/inera-core/inera-core/fsh-generated/resources/StructureDefinition-inera-core-practitionerrole : 0 / 1 / 4
+</table>
+
+== n/a ==
+
+
+== fsh-generated/resources/HealthcareService-ExampleHealthcareService.json ==
+
+
+== fsh-generated/resources/ImplementationGuide-inera.fhir.inera-core.json ==
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.jurisdiction[0]: Reference to deprecated ValueSet http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.definition.parameter[6].code: Referens till experimentell CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.definition.parameter[7].code: Referens till experimentell CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.definition.parameter[8].code: Referens till experimentell CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.definition.parameter[9].code: Referens till experimentell CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.definition.parameter[10].code: Referens till experimentell CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.definition.parameter[11].code: Referens till experimentell CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.definition.parameter[12].code: Referens till experimentell CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.definition.parameter[13].code: Referens till experimentell CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.definition.parameter[14].code: Referens till experimentell CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.definition.parameter[15].code: Referens till experimentell CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.definition.parameter[16].code: Referens till experimentell CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.definition.parameter[17].code: Referens till experimentell CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.definition.parameter[18].code: Referens till experimentell CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.definition.parameter[19].code: Referens till experimentell CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.definition.parameter[20].code: Referens till experimentell CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: ImplementationGuide/inera.fhir.inera-core: ImplementationGuide.definition.parameter[26].code: Referens till experimentell CodeSystem http://hl7.org/fhir/guide-parameter-code|5.0.0
+INFORMATION: Resource: The resource ImplementationGuide/inera.fhir.inera-core could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/Organization-ExampleOrganization.json ==
+WARNING: Organization/ExampleOrganization: Organization.identifier[0].system: Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.29.4.19'
+
+
+== fsh-generated/resources/Patient-ExamplePatient.json ==
+WARNING: Patient/ExamplePatient: Patient.identifier[0].system: Ingen definition kunde hittas för URL-värdet 'http://electronichealth.se/identifier/personnummer'
+
+
+== fsh-generated/resources/Practitioner-ExamplePractitioner.json ==
+WARNING: Practitioner/ExamplePractitioner: Practitioner.identifier[0].system: Ingen definition kunde hittas för URL-värdet 'urn:oid:1.2.752.29.4.19'
+
+
+== fsh-generated/resources/PractitionerRole-ExamplePractitionerRole.json ==
+WARNING: PractitionerRole/ExamplePractitionerRole: PractitionerRole.code[0].coding[0].system: A definition for CodeSystem 'urn:oid:1.2.752.129.2.2.1.4' could not be found, so the code cannot be validated
+
+
+== fsh-generated/resources/StructureDefinition-inera-core-healthcareservice.json ==
+INFORMATION: StructureDefinition/inera-core-healthcareservice: StructureDefinition.jurisdiction[0]: Reference to deprecated ValueSet http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0
+INFORMATION: StructureDefinition/inera-core-healthcareservice: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
+WARNING: StructureDefinition/inera-core-healthcareservice: StructureDefinition.snapshot.element[24].binding: Definitionen för elementet 'HealthcareService.specialty' binder till värdemängden 'http://hl7.org/fhir/ValueSet/c80-practice-codes|5.0.0' som är experimentell, men denna struktur är inte märkt som experimentell
+INFORMATION: Resource: The resource StructureDefinition/inera-core-healthcareservice could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-inera-core-organization.json ==
+INFORMATION: StructureDefinition/inera-core-organization: StructureDefinition.jurisdiction[0]: Reference to deprecated ValueSet http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0
+INFORMATION: StructureDefinition/inera-core-organization: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
+INFORMATION: Resource: The resource StructureDefinition/inera-core-organization could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-inera-core-patient.json ==
+INFORMATION: StructureDefinition/inera-core-patient: StructureDefinition.jurisdiction[0]: Reference to deprecated ValueSet http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0
+INFORMATION: StructureDefinition/inera-core-patient: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
+INFORMATION: Resource: The resource StructureDefinition/inera-core-patient could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-inera-core-practitioner.json ==
+INFORMATION: StructureDefinition/inera-core-practitioner: StructureDefinition.jurisdiction[0]: Reference to deprecated ValueSet http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0
+INFORMATION: StructureDefinition/inera-core-practitioner: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
+INFORMATION: Resource: The resource StructureDefinition/inera-core-practitioner could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-inera-core-practitionerrole.json ==
+INFORMATION: StructureDefinition/inera-core-practitionerrole: StructureDefinition.jurisdiction[0]: Reference to deprecated ValueSet http://hl7.org/fhir/ValueSet/jurisdiction|5.0.0
+INFORMATION: StructureDefinition/inera-core-practitionerrole: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
+WARNING: StructureDefinition/inera-core-practitionerrole: StructureDefinition.snapshot.element[36].binding: Definitionen för elementet 'PractitionerRole.specialty' binder till värdemängden 'http://hl7.org/fhir/ValueSet/c80-practice-codes|5.0.0' som är experimentell, men denna struktur är inte märkt som experimentell
+INFORMATION: Resource: The resource StructureDefinition/inera-core-practitionerrole could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+

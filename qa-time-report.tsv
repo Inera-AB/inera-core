@@ -1,0 +1,25 @@
+Source File	Size	loadResources	load	generateSnapshots	load-configure	scan	loadDepInfo	loadInfo	checkR4R4B	generateNarratives	validate	loadLists	checkConformanceResources	checkConformanceResources2	checkConformanceResources3	generateLogicalMaps	validateExpressions	scanForUsageStats	checkURLsUnique	processProvenanceDetails	translate	generate1	generate2	generateLogicals	makeDependencies	generateExampleZip	generateValidationPack	scanProfilesForR5	scanExamplesForR5
+/fsh-generated/resources/ImplementationGuide-inera.fhir.inera-core.json	6991	-	0	0	0	0	0	0	15	307	0	0	0	0	0	0	0	1	0	0	0	93	80	0	0	0	1	0	1
+fsh-generated/resources/HealthcareService-ExampleHealthcareService.json	331	4	0	0	2	0	0	0	1	159	0	0	0	0	0	0	0	0	0	0	0	17	14	0	0	2	0	0	0
+fsh-generated/resources/Organization-ExampleOrganization.json	595	2	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	12	13	0	0	0	0	0	0
+fsh-generated/resources/Patient-ExamplePatient.json	465	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	9	11	0	0	0	0	0	0
+fsh-generated/resources/Practitioner-ExamplePractitioner.json	429	3	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	10	9	0	0	0	0	0	0
+fsh-generated/resources/PractitionerRole-ExamplePractitionerRole.json	572	1	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	11	10	0	0	0	0	0	0
+fsh-generated/resources/StructureDefinition-inera-core-healthcareservice.json	3029	4	0	73	0	0	0	0	0	679	0	0	2	0	0	0	0	3	0	0	0	160	1389	0	1	0	7	0	2
+fsh-generated/resources/StructureDefinition-inera-core-organization.json	3432	4	0	62	0	0	1	0	0	39	0	0	0	0	0	0	0	0	0	0	0	96	592	0	0	0	5	0	0
+fsh-generated/resources/StructureDefinition-inera-core-patient.json	3826	4	0	95	1	0	0	0	0	36	0	0	0	0	0	0	0	2	0	0	0	144	791	0	0	0	7	0	1
+fsh-generated/resources/StructureDefinition-inera-core-practitioner.json	3841	4	0	64	0	0	0	0	0	25	0	0	0	0	0	0	0	1	0	0	0	89	586	0	0	0	6	0	1
+fsh-generated/resources/StructureDefinition-inera-core-practitionerrole.json	4454	4	0	44	0	0	0	0	0	19	0	0	0	0	0	0	0	1	0	0	0	77	436	0	0	0	4	0	0
+/input/includes/menu.xml	988	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/fsh-generated/includes/fsh-link-references.md	694	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/downloads.md	271	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0
+/input/pagecontent/introduction.md	980	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/index.md	2356	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/usage.md	958	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/about.md	720	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/input/pagecontent/basprofiler.md	2014	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/input/pagecontent/version-history.md	384	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+/template/config	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/template/config/_config.yml	140	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/temp/pages/_includes/artifacts.xml	216	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	0	0	0	0	0	0	0
+/temp/pages/_includes/fragment-artifacts-table.html	4272	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	1	0	0	0	0	0	0

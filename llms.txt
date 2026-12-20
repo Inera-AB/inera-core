@@ -1,0 +1,34 @@
+# inera.fhir.inera-core#0.1.0: Inera Core(sv)
+
+## Pages
+
+* [Hem](sv/index.md)
+* [Nedladdningar](sv/downloads.md)
+* [Förhållande till basprofilerna](sv/basprofiler.md)
+* [Om](sv/about.md)
+* [Versionshistorik](sv/version-history.md)
+* [Att ärva från](sv/usage.md)
+* [Inledning](sv/introduction.md)
+* [Sammanfattning av artefakter](sv/artifacts.md)
+
+## Resources
+
+### Resource Profiles
+
+* [Inera Core HealthcareService](sv/StructureDefinition-inera-core-healthcareservice.md)
+* [Inera Core Organization](sv/StructureDefinition-inera-core-organization.md)
+* [Inera Core Patient](sv/StructureDefinition-inera-core-patient.md)
+* [Inera Core Practitioner](sv/StructureDefinition-inera-core-practitioner.md)
+* [Inera Core PractitionerRole](sv/StructureDefinition-inera-core-practitionerrole.md)
+
+### ImplementationGuides
+
+* [Inera Core](sv/ImplementationGuide-inera.fhir.inera-core.md)
+
+### Examples
+
+* [Distriktssköterskemottagningen (HealthcareService)](sv/HealthcareService-ExampleHealthcareService.md)
+* [Vårdcentralen Solrosen (Organization)](sv/Organization-ExampleOrganization.md)
+* [ExamplePatient (Patient)](sv/Patient-ExamplePatient.md)
+* [ExamplePractitioner (Practitioner)](sv/Practitioner-ExamplePractitioner.md)
+* [ExamplePractitionerRole (PractitionerRole)](sv/PractitionerRole-ExamplePractitionerRole.md)
